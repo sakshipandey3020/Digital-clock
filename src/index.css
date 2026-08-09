@@ -1,0 +1,108 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap');
+
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  /* Soft Light Gradient */
+  background: linear-gradient(
+    -45deg,
+    #dbeafe,
+    #e0f2fe,
+    #ede9fe,
+    #fce7f3
+  );
+
+  background-size: 400% 400%;
+  animation: gradientBG 12s ease infinite;
+
+  font-family: 'Orbitron', sans-serif;
+}
+
+/* Animated Background */
+@keyframes gradientBG {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* Clock Card */
+.clock-container {
+  padding: 50px 80px;
+  border-radius: 28px;
+
+  background: rgba(255, 255, 255, 0.35);
+
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+
+  border: 1px solid rgba(255, 255, 255, 0.4);
+
+  box-shadow:
+    0 8px 32px rgba(31, 38, 135, 0.15),
+    0 4px 12px rgba(0, 0, 0, 0.08);
+
+  text-align: center;
+
+  transition: all 0.3s ease;
+}
+
+/* Hover Effect */
+.clock-container:hover {
+  transform: translateY(-5px) scale(1.02);
+
+  box-shadow:
+    0 12px 40px rgba(31, 38, 135, 0.2),
+    0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Time Text */
+h1 {
+  margin: 0;
+
+  font-size: 72px;
+  font-weight: 700;
+  letter-spacing: 4px;
+
+  color: #2563eb;
+
+  text-shadow:
+    0 0 10px rgba(37, 99, 235, 0.3);
+
+  animation: pulse 2s infinite alternate;
+}
+
+/* Glow Animation */
+@keyframes pulse {
+  from {
+    transform: scale(1);
+    opacity: 0.9;
+  }
+
+  to {
+    transform: scale(1.02);
+    opacity: 1;
+  }
+}
+
+/* Date Text */
+h2 {
+  margin-top: 18px;
+
+  color: #475569;
+  font-size: 20px;
+  font-weight: 500;
+  letter-spacing: 2px;
+}
